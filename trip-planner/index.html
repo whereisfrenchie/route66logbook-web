@@ -31,6 +31,7 @@
 <link rel="preload" href="/fonts/apfel-grotezk-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles/fonts.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Route 66 trip planner: your day by day itinerary","url":"https://route66logbook.com/trip-planner/","applicationCategory":"TravelApplication","operatingSystem":"Any","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Route 66 Logbook","url":"https://route66logbook.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://route66logbook.com/"},{"@type":"ListItem","position":2,"name":"Trip planner","item":"https://route66logbook.com/trip-planner/"}]}</script>
 <style>
 
 :root{--coral:#ea5b56;--coral-d:#d4473f;--teal:#6daeab;--teal-l:#e3f0ef;--sand:#f7f4f0;--sand-2:#efe9e1;--char:#2b3033;--char-2:#4a5155;--muted:#6f767a;--line:#e3ddd4;--white:#fff;
@@ -227,6 +228,21 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
 
 .yourway{background:rgba(109,174,171,.14);border-left:3px solid var(--teal);padding:20px 24px;border-radius:0 12px 12px 0;margin:-8px 0 40px;max-width:820px}.yourway h3{font-family:var(--sans,inherit);font-size:20px;margin:0 0 6px}.yourway p{margin:0 0 10px;font-size:16px;line-height:1.55}.yourway a{color:var(--teal-d,#2f7d79);font-weight:600;text-decoration:underline;text-underline-offset:3px}.sugg{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#7a7f82;margin:14px 0 6px}
 
+/* copy below the quiz introduction (part of the start page, so it hides during the quiz and on results) */
+.guide-copy{max-width:760px}
+.guide-copy h2{font-size:clamp(32px,4.2vw,50px);margin-bottom:20px}
+.guide-copy p,.guide-copy li{font-size:17px;line-height:1.65;color:var(--char-2)}
+.guide-copy ul{padding-left:20px;margin:18px 0 22px;display:grid;gap:10px}
+.guide-copy li::marker{color:var(--coral)}
+.guide-copy b{font-weight:600;color:var(--char)}
+.guide-copy h3{font-size:21px;line-height:1.2;margin:30px 0 8px}
+.guide-copy h2+h3{margin-top:0}
+.guide-copy a{color:var(--char);text-decoration-color:var(--coral);text-underline-offset:3px}
+.guide-copy a:hover{color:var(--coral)}
+.guide-copy .by{margin-top:16px}
+.guide-copy .by b{margin-right:14px}
+/* small phones: "Bloomington→Litchfield" is one unbreakable word unless the line may break at the arrow */
+@media (max-width:400px){.day h4 .arr{display:inline-block}}
 </style>
 </head>
 <body>
@@ -249,6 +265,42 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
     <div><b>03</b><h2 class="h4">Your road</h2><p>The diners, giants, ghost towns or canyons you came for.</p></div>
   </div></div>
   <noscript><p class="wrap">The trip planner needs JavaScript. You can still read our <a href="/guides/route-66-itinerary/">Route 66 itinerary guide</a>.</p></noscript>
+  <section class="sec white"><div class="wrap"><div class="guide-copy">
+    <h2>How many days do you need?</h2>
+    <p>For a first full trip, I’d aim for 21 days. It leaves room for old alignments, museums and the stops you didn’t plan.</p>
+    <ul>
+      <li><b>Under a week:</b> pick one stretch and do it well.</li>
+      <li><b>7 to 10 days:</b> a sampler. You can drive the whole road briskly, but one section may be the better trip.</li>
+      <li><b>14 days:</b> the whole road, with some discipline about what to skip.</li>
+      <li><b>21 days:</b> time to slow down.</li>
+      <li><b>A month:</b> the luxury version. Stay two nights where it deserves it.</li>
+    </ul>
+    <p><a href="/guides/how-many-days-route-66/">How many days do you need to drive Route 66?</a></p>
+  </div></div></section>
+  <section class="sec"><div class="wrap"><div class="guide-copy">
+    <h2>Built by someone who drove it</h2>
+    <p>I first drove a piece of Route 66 in 2017, Illinois especially. In March 2026 I came back for the full road, Los Angeles to Chicago. This planner is a first draft of your trip, not someone else’s version of it. Change it as you go.</p>
+    <p class="by"><b>Carole</b><a href="/about/">Read my story</a></p>
+  </div></div></section>
+  <section class="sec white"><div class="wrap"><div class="guide-copy">
+    <h2>Questions</h2>
+    <h3>Is the Route 66 trip planner free?</h3>
+    <p>Yes. It’s free and you don’t need an account.</p>
+    <h3>Can I drive Route 66 from Santa Monica to Chicago?</h3>
+    <p>Yes. Choose eastbound and the itinerary runs from Santa Monica towards Chicago.</p>
+    <h3>Can I plan just part of Route 66?</h3>
+    <p>Yes. Choose the Midwest, the heartland or the Southwest. Not sure? The planner suggests what fits your time.</p>
+    <h3>Does it follow the historic road?</h3>
+    <p>Distances are approximate and follow the historic alignments. Some old sections are unpaved, rough or closed, so check local conditions before you drive them.</p>
+    <h3>Does it work for an RV or a motorcycle?</h3>
+    <p>Yes. Choose your vehicle and the plan includes advice for it.</p>
+    <h3>Can I save my itinerary?</h3>
+    <p>Yes. Share or bookmark the link to your plan, or print it.</p>
+    <h3>What does the app add?</h3>
+    <p>The planner gives you a few highlights for each day. The Route 66 Logbook app, on iPhone and Android, maps more than 1,000 stops across all eight states, kept up to date by travellers. The map is free to explore. A one-time unlock adds planning and your own logbook. No subscription.</p>
+    <h3>How long is Route 66?</h3>
+    <p>Historically, 2,448 miles (3,940 km) from Chicago to Santa Monica. The road moved many times, so it depends which alignments you follow. The route in our planner measures about 2,316 miles (3,727 km).</p>
+  </div></div></section>
 </section>
 <section id="quiz" class="quiz hidden" aria-labelledby="qTitle"><div class="wrap">
   <div class="card fade" id="qCard">

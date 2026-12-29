@@ -31,6 +31,7 @@
 <link rel="preload" href="/fonts/apfel-grotezk-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles/fonts.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Planificador de viaje por la Route 66: tu itinerario día a día","url":"https://route66logbook.com/es/trip-planner/","applicationCategory":"TravelApplication","operatingSystem":"Any","inLanguage":"es","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Route 66 Logbook","url":"https://route66logbook.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://route66logbook.com/es/"},{"@type":"ListItem","position":2,"name":"Planificador de viaje","item":"https://route66logbook.com/es/trip-planner/"}]}</script>
 <style>
 
 :root{--coral:#ea5b56;--coral-d:#d4473f;--teal:#6daeab;--teal-l:#e3f0ef;--sand:#f7f4f0;--sand-2:#efe9e1;--char:#2b3033;--char-2:#4a5155;--muted:#6f767a;--line:#e3ddd4;--white:#fff;
@@ -227,6 +228,21 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
 
 .yourway{background:rgba(109,174,171,.14);border-left:3px solid var(--teal);padding:20px 24px;border-radius:0 12px 12px 0;margin:-8px 0 40px;max-width:820px}.yourway h3{font-family:var(--sans,inherit);font-size:20px;margin:0 0 6px}.yourway p{margin:0 0 10px;font-size:16px;line-height:1.55}.yourway a{color:var(--teal-d,#2f7d79);font-weight:600;text-decoration:underline;text-underline-offset:3px}.sugg{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#7a7f82;margin:14px 0 6px}
 
+/* copy below the quiz introduction (part of the start page, so it hides during the quiz and on results) */
+.guide-copy{max-width:760px}
+.guide-copy h2{font-size:clamp(32px,4.2vw,50px);margin-bottom:20px}
+.guide-copy p,.guide-copy li{font-size:17px;line-height:1.65;color:var(--char-2)}
+.guide-copy ul{padding-left:20px;margin:18px 0 22px;display:grid;gap:10px}
+.guide-copy li::marker{color:var(--coral)}
+.guide-copy b{font-weight:600;color:var(--char)}
+.guide-copy h3{font-size:21px;line-height:1.2;margin:30px 0 8px}
+.guide-copy h2+h3{margin-top:0}
+.guide-copy a{color:var(--char);text-decoration-color:var(--coral);text-underline-offset:3px}
+.guide-copy a:hover{color:var(--coral)}
+.guide-copy .by{margin-top:16px}
+.guide-copy .by b{margin-right:14px}
+/* small phones: "Bloomington→Litchfield" is one unbreakable word unless the line may break at the arrow */
+@media (max-width:400px){.day h4 .arr{display:inline-block}}
 </style>
 </head>
 <body>
@@ -249,6 +265,42 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
     <div><b>03</b><h2 class="h4">Tu ruta</h2><p>Los diners, los gigantes, los pueblos fantasma o los cañones que te llaman.</p></div>
   </div></div>
   <noscript><p class="wrap">El planificador necesita JavaScript.</p></noscript>
+  <section class="sec white"><div class="wrap"><div class="guide-copy">
+    <h2>¿Cuántos días necesitas?</h2>
+    <p>Para un primer viaje completo, yo apuntaría a 21 días. Así queda espacio para los trazados antiguos, los museos y las paradas que no tenías planeadas.</p>
+    <ul>
+      <li><b>Menos de una semana:</b> elige un solo tramo y hazlo bien.</li>
+      <li><b>De 7 a 10 días:</b> una muestra. Puedes hacer toda la ruta a buen ritmo, pero quizá un solo tramo sea mejor viaje.</li>
+      <li><b>14 días:</b> toda la ruta, con algo de disciplina para decidir qué te saltas.</li>
+      <li><b>21 días:</b> tiempo para bajar el ritmo.</li>
+      <li><b>Un mes:</b> la versión de lujo. Quédate dos noches donde valga la pena.</li>
+    </ul>
+    <p><a href="/es/guides/how-many-days-route-66/">¿Cuántos días necesitas para recorrer la Route 66?</a></p>
+  </div></div></section>
+  <section class="sec"><div class="wrap"><div class="guide-copy">
+    <h2>Creado por alguien que la recorrió</h2>
+    <p>Manejé un primer tramo de la Route 66 en 2017, sobre todo Illinois. En marzo de 2026 volví por la ruta completa, de Los Ángeles a Chicago. Este planificador te da un primer borrador de tu viaje, no la versión de alguien más. Cámbialo sobre la marcha.</p>
+    <p class="by"><b>Carole</b><a href="/es/about/">Lee mi historia</a></p>
+  </div></div></section>
+  <section class="sec white"><div class="wrap"><div class="guide-copy">
+    <h2>Preguntas</h2>
+    <h3>¿El planificador de viaje de la Route 66 es gratis?</h3>
+    <p>Sí. Es gratis y no necesitas una cuenta.</p>
+    <h3>¿Puedo recorrer la Route 66 de Santa Monica a Chicago?</h3>
+    <p>Sí. Elige «Hacia el este» y el itinerario va de Santa Monica hacia Chicago.</p>
+    <h3>¿Puedo planear solo una parte de la Route 66?</h3>
+    <p>Sí. Elige el Medio Oeste, el corazón del país o el Suroeste. ¿No sabes? El planificador te sugiere lo que encaja con tu tiempo.</p>
+    <h3>¿Sigue la ruta histórica?</h3>
+    <p>Las distancias son aproximadas y siguen los trazados históricos. Algunos tramos viejos no están pavimentados, están en mal estado o cerrados, así que revisa las condiciones locales antes de tomarlos.</p>
+    <h3>¿Sirve para una casa rodante o una moto?</h3>
+    <p>Sí. Elige tu vehículo y el plan incluye consejos para él.</p>
+    <h3>¿Puedo guardar mi itinerario?</h3>
+    <p>Sí. Comparte el enlace de tu plan, guárdalo en favoritos o imprime el itinerario.</p>
+    <h3>¿Qué agrega la app?</h3>
+    <p>El planificador te da algunos imperdibles por día. La app Route 66 Logbook, para iPhone y Android, tiene en el mapa más de 1000 paradas en los ocho estados, actualizadas por quienes recorren la ruta. Explorar el mapa es gratis. Un pago único agrega la planificación y tu propio Diario. Sin suscripción.</p>
+    <h3>¿Cuánto mide la Route 66?</h3>
+    <p>Históricamente, 2448 millas (3940 km) de Chicago a Santa Monica. La ruta cambió de trazado muchas veces, así que depende de cuáles sigas. La ruta de nuestro planificador mide unas 2316 millas (3727 km).</p>
+  </div></div></section>
 </section>
 <section id="quiz" class="quiz hidden" aria-labelledby="qTitle"><div class="wrap">
   <div class="card fade" id="qCard">

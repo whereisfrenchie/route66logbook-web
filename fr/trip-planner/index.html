@@ -31,6 +31,7 @@
 <link rel="preload" href="/fonts/apfel-grotezk-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles/fonts.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Planificateur de voyage Route 66 : ton itinéraire jour par jour","url":"https://route66logbook.com/fr/trip-planner/","applicationCategory":"TravelApplication","operatingSystem":"Any","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Route 66 Logbook","url":"https://route66logbook.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://route66logbook.com/fr/"},{"@type":"ListItem","position":2,"name":"Planificateur de voyage","item":"https://route66logbook.com/fr/trip-planner/"}]}</script>
 <style>
 
 :root{--coral:#ea5b56;--coral-d:#d4473f;--teal:#6daeab;--teal-l:#e3f0ef;--sand:#f7f4f0;--sand-2:#efe9e1;--char:#2b3033;--char-2:#4a5155;--muted:#6f767a;--line:#e3ddd4;--white:#fff;
@@ -227,6 +228,21 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
 
 .yourway{background:rgba(109,174,171,.14);border-left:3px solid var(--teal);padding:20px 24px;border-radius:0 12px 12px 0;margin:-8px 0 40px;max-width:820px}.yourway h3{font-family:var(--sans,inherit);font-size:20px;margin:0 0 6px}.yourway p{margin:0 0 10px;font-size:16px;line-height:1.55}.yourway a{color:var(--teal-d,#2f7d79);font-weight:600;text-decoration:underline;text-underline-offset:3px}.sugg{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#7a7f82;margin:14px 0 6px}
 
+/* copy below the quiz introduction (part of the start page, so it hides during the quiz and on results) */
+.guide-copy{max-width:760px}
+.guide-copy h2{font-size:clamp(32px,4.2vw,50px);margin-bottom:20px}
+.guide-copy p,.guide-copy li{font-size:17px;line-height:1.65;color:var(--char-2)}
+.guide-copy ul{padding-left:20px;margin:18px 0 22px;display:grid;gap:10px}
+.guide-copy li::marker{color:var(--coral)}
+.guide-copy b{font-weight:600;color:var(--char)}
+.guide-copy h3{font-size:21px;line-height:1.2;margin:30px 0 8px}
+.guide-copy h2+h3{margin-top:0}
+.guide-copy a{color:var(--char);text-decoration-color:var(--coral);text-underline-offset:3px}
+.guide-copy a:hover{color:var(--coral)}
+.guide-copy .by{margin-top:16px}
+.guide-copy .by b{margin-right:14px}
+/* small phones: "Bloomington→Litchfield" is one unbreakable word unless the line may break at the arrow */
+@media (max-width:400px){.day h4 .arr{display:inline-block}}
 </style>
 </head>
 <body>
@@ -249,6 +265,42 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
     <div><b>03</b><h2 class="h4">Ta route</h2><p>Les diners, les géants, les villes fantômes ou les canyons qui te font rêver.</p></div>
   </div></div>
   <noscript><p class="wrap">Le planificateur a besoin de JavaScript.</p></noscript>
+  <section class="sec white"><div class="wrap"><div class="guide-copy">
+    <h2>Combien de jours te faut-il ?</h2>
+    <p>Pour une première Route 66 complète, je viserais 21 jours. Ça laisse de la place aux anciens tracés, aux musées et aux arrêts que tu n’avais pas prévus.</p>
+    <ul>
+      <li><b>Moins d’une semaine :</b> choisis un seul tronçon et fais-le bien.</li>
+      <li><b>7 à 10 jours :</b> un échantillon. Tu peux faire toute la route à bon rythme, mais un seul tronçon fera peut-être un plus beau voyage.</li>
+      <li><b>14 jours :</b> toute la route, avec un peu de discipline sur ce que tu laisses de côté.</li>
+      <li><b>21 jours :</b> le temps de ralentir.</li>
+      <li><b>Un mois :</b> la version luxe. Reste deux nuits là où ça le mérite.</li>
+    </ul>
+    <p><a href="/fr/guides/how-many-days-route-66/">Combien de jours faut-il pour parcourir la Route 66 ?</a></p>
+  </div></div></section>
+  <section class="sec"><div class="wrap"><div class="guide-copy">
+    <h2>Créé par quelqu’un qui l’a parcourue</h2>
+    <p>J’ai roulé un premier morceau de la Route 66 en 2017, l’Illinois surtout. En mars 2026, je suis revenue pour toute la route, de Los Angeles à Chicago. Ce planificateur te donne un premier brouillon de ton voyage, pas la version de quelqu’un d’autre. Change-le en chemin.</p>
+    <p class="by"><b>Carole</b><a href="/fr/about/">Lire mon histoire</a></p>
+  </div></div></section>
+  <section class="sec white"><div class="wrap"><div class="guide-copy">
+    <h2>Questions</h2>
+    <h3>Le planificateur de voyage Route 66 est-il gratuit ?</h3>
+    <p>Oui. Il est gratuit et tu n’as pas besoin de compte.</p>
+    <h3>Peut-on faire la Route 66 de Santa Monica à Chicago ?</h3>
+    <p>Oui. Choisis « Vers l’est » et l’itinéraire part de Santa Monica en direction de Chicago.</p>
+    <h3>Puis-je préparer seulement une partie de la Route 66 ?</h3>
+    <p>Oui. Choisis le Midwest, le cœur du pays ou le Sud-Ouest. Tu hésites ? Le planificateur te propose ce qui convient à ton temps.</p>
+    <h3>Est-ce que l’itinéraire suit la route historique ?</h3>
+    <p>Les distances sont approximatives et suivent les tracés historiques. Certains anciens tronçons sont non goudronnés, abîmés ou fermés : vérifie les conditions sur place avant de t’y engager.</p>
+    <h3>Ça marche pour un camping-car ou une moto ?</h3>
+    <p>Oui. Choisis ton véhicule et ton plan comprend des conseils adaptés.</p>
+    <h3>Puis-je garder mon itinéraire ?</h3>
+    <p>Oui. Partage le lien de ton plan, ajoute-le à tes favoris ou imprime ton itinéraire.</p>
+    <h3>Qu’est-ce que l’app apporte en plus ?</h3>
+    <p>Le planificateur te donne quelques temps forts par jour. L’app Route 66 Logbook, sur iPhone et Android, cartographie plus de 1 000 arrêts dans les huit États, tenus à jour par les voyageurs. Explorer la carte est gratuit. Un déblocage unique ajoute la planification et ton propre Carnet. Sans abonnement.</p>
+    <h3>Quelle est la longueur de la Route 66 ?</h3>
+    <p>Historiquement, 2 448 miles (3 940 km) de Chicago à Santa Monica. La route a changé de tracé de nombreuses fois : tout dépend donc de ceux que tu suis. L’itinéraire de notre planificateur mesure environ 2 316 miles (3 727 km).</p>
+  </div></div></section>
 </section>
 <section id="quiz" class="quiz hidden" aria-labelledby="qTitle"><div class="wrap">
   <div class="card fade" id="qCard">

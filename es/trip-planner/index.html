@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Planificador de viaje por la Route 66: tu itinerario día a día · Route 66 Logbook</title>
-<meta name="description" content="Planea tu viaje por la Route 66 en un minuto. Elige tus días, la temporada y tus intereses, y obtén un itinerario día a día de Chicago a Santa Monica, con paradas, consejos y un enlace para compartir.">
+<title>Planificador gratis de la Route 66: tu itinerario día a día · Route 66 Logbook</title>
+<meta name="description" content="Arma gratis tu itinerario por la Route 66, día a día: millas aproximadas, tiempos de manejo, dónde pasar la noche y paradas históricas. Sin cuenta.">
 <link rel="canonical" href="https://route66logbook.com/es/trip-planner/">
 <link rel="alternate" hreflang="en" href="https://route66logbook.com/trip-planner/">
 <link rel="alternate" hreflang="fr" href="https://route66logbook.com/fr/trip-planner/">
@@ -16,21 +16,21 @@
 <meta property="og:site_name" content="Route 66 Logbook">
 <meta property="og:locale" content="es_419">
 <meta property="og:url" content="https://route66logbook.com/es/trip-planner/">
-<meta property="og:title" content="Planificador de viaje por la Route 66: tu itinerario día a día · Route 66 Logbook">
-<meta property="og:description" content="Planea tu viaje por la Route 66 en un minuto. Elige tus días, la temporada y tus intereses, y obtén un itinerario día a día de Chicago a Santa Monica, con paradas, consejos y un enlace para compartir.">
+<meta property="og:title" content="Planificador gratis de la Route 66: tu itinerario día a día · Route 66 Logbook">
+<meta property="og:description" content="Arma gratis tu itinerario por la Route 66, día a día: millas aproximadas, tiempos de manejo, dónde pasar la noche y paradas históricas. Sin cuenta.">
 <meta property="og:image" content="https://route66logbook.com/images/og-home.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Planificador de viaje por la Route 66: tu itinerario día a día · Route 66 Logbook">
-<meta name="twitter:description" content="Planea tu viaje por la Route 66 en un minuto. Elige tus días, la temporada y tus intereses, y obtén un itinerario día a día de Chicago a Santa Monica, con paradas, consejos y un enlace para compartir.">
+<meta name="twitter:title" content="Planificador gratis de la Route 66: tu itinerario día a día · Route 66 Logbook">
+<meta name="twitter:description" content="Arma gratis tu itinerario por la Route 66, día a día: millas aproximadas, tiempos de manejo, dónde pasar la noche y paradas históricas. Sin cuenta.">
 <meta name="twitter:image" content="https://route66logbook.com/images/og-home.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&amp;display=swap" rel="stylesheet">
 <link rel="preload" href="/fonts/apfel-grotezk-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles/fonts.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Planificador de viaje por la Route 66: tu itinerario día a día","url":"https://route66logbook.com/es/trip-planner/","applicationCategory":"TravelApplication","operatingSystem":"Any","inLanguage":"es","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Route 66 Logbook","url":"https://route66logbook.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Planificador de viaje por la Route 66","description":"Un planificador en línea gratuito que arma un itinerario día a día por la Route 66 a partir de siete respuestas, con millas y tiempos de manejo aproximados, lugares para pasar la noche y paradas sugeridas.","url":"https://route66logbook.com/es/trip-planner/","applicationCategory":"TravelApplication","operatingSystem":"Any","inLanguage":"es","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Route 66 Logbook","url":"https://route66logbook.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://route66logbook.com/es/"},{"@type":"ListItem","position":2,"name":"Planificador de viaje","item":"https://route66logbook.com/es/trip-planner/"}]}</script>
 <style>
 
@@ -243,6 +243,20 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
 .guide-copy .by b{margin-right:14px}
 /* small phones: "Bloomington→Litchfield" is one unbreakable word unless the line may break at the arrow */
 @media (max-width:400px){.day h4 .arr{display:inline-block}}
+/* landing copy, second version */
+.hero .eyebrow{font-size:14px;letter-spacing:.12em}
+.hero .wrap.how{display:block}
+.hero h1 .red,.nb{white-space:nowrap}
+.guide-copy p+p{margin-top:16px}
+.steps3-h{font-size:clamp(28px,3.4vw,40px);margin:64px 0 0}
+.hero .steps3-h+.steps3{margin-top:24px}
+.get{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+.get div{background:var(--sand);border-radius:20px;padding:26px 24px}
+.guide-copy.wide{max-width:none}.guide-copy.wide>p{max-width:760px}
+.guide-copy .get h3{margin:0 0 8px;font-size:20px}
+.guide-copy .get p{font-size:16px;line-height:1.55}
+.start-again{margin-top:26px}
+@media (max-width:860px){.get{grid-template-columns:1fr;gap:14px}}
 </style>
 </head>
 <body>
@@ -251,22 +265,39 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
 <section id="welcome" class="fade">
   <div class="hero"><div class="wrap">
     <div>
-      <span class="eyebrow">Planificador · 100 años de la Mother Road</span>
-      <h1>Planea tu viaje por la <span class="red">Route 66</span></h1>
-      <p class="lede">Cuéntanos cuánto tiempo tienes, cuándo viajas y qué te gusta. Trazamos tu ruta día a día de Chicago a Santa Monica, o el tramo que mejor te quede.</p>
-      <button class="btn" id="startBtn" type="button">Hacer el quiz</button>
-      <div class="meta"><span>Aprox. 1 minuto</span><span>·</span><span>7 preguntas</span><span>·</span><span>Itinerario día a día</span></div>
+      <span class="eyebrow">Gratis · Sin registro · Hecho para tu viaje</span>
+      <h1>Planea gratis tu viaje por la <span class="red">Route 66</span></h1>
+      <p class="lede">Cuéntanos cuántos días tienes, cuándo viajas y qué te gusta. Recibes un itinerario día a día para toda la ruta, o para el tramo que mejor te quede, en la dirección que quieras.</p>
+      <button class="btn" id="startBtn" type="button">Armar mi itinerario</button>
+      <div class="meta"><span>Aprox. 1 minuto</span><span>·</span><span>7 preguntas</span><span>·</span><span>Para compartir o imprimir</span></div>
     </div>
     <div class="hero-img"><img src="/images/3.jpg" alt="Wigwam Motel en la Route 66"></div>
   </div>
-  <div class="wrap steps3">
-    <div><b>01</b><h2 class="h4">Tu tiempo</h2><p>Cuántos días, qué tramo y en qué dirección.</p></div>
-    <div><b>02</b><h2 class="h4">Tu viaje</h2><p>La temporada, el vehículo y tu ritmo.</p></div>
-    <div><b>03</b><h2 class="h4">Tu ruta</h2><p>Los diners, los gigantes, los pueblos fantasma o los cañones que te llaman.</p></div>
-  </div></div>
+  <div class="wrap how"><h2 class="steps3-h">Cómo funciona el planificador</h2><div class="steps3">
+    <div><b>01</b><h3 class="h4">Tu tiempo</h3><p>Cuántos días, qué tramo y en qué dirección.</p></div>
+    <div><b>02</b><h3 class="h4">Tu viaje</h3><p>La temporada, el vehículo y tu ritmo.</p></div>
+    <div><b>03</b><h3 class="h4">Tu ruta</h3><p>Los diners, los gigantes, los pueblos fantasma o los cañones que te llaman.</p></div>
+  </div></div></div>
   <noscript><p class="wrap">El planificador necesita JavaScript.</p></noscript>
+  <section class="sec white"><div class="wrap"><div class="guide-copy wide">
+    <h2>Qué incluye tu itinerario</h2>
+    <p>El planificador de Route 66 Logbook convierte siete respuestas en un plan para empezar: cuánto manejar cada día, dónde pasar la noche y por qué vale la pena parar.</p>
+    <div class="get">
+      <div><h3>Etapas día a día</h3><p>Dónde empieza y termina cada día, con un lugar para pasar la noche.</p></div>
+      <div><h3>Millas y tiempo de manejo</h3><p>Cifras aproximadas para cada día, y el tiempo que conviene dejar para las paradas.</p></div>
+      <div><h3>Paradas a tu gusto</h3><p>Diners, neón, museos, gigantes de carretera o pueblos fantasma, elegidos según tus intereses.</p></div>
+      <div><h3>Consejos para tu viaje</h3><p>Recomendaciones para tu temporada y tu vehículo, y una lista para revisar antes de salir.</p></div>
+      <div><h3>Tu tramo, tu dirección</h3><p>Hacia el oeste o hacia el este, los ocho estados o una sola parte.</p></div>
+      <div><h3>Para guardar</h3><p>Guárdalo en favoritos, imprímelo o comparte el enlace con quien te acompañe.</p></div>
+    </div>
+  </div></div></section>
+  <section class="sec"><div class="wrap"><div class="guide-copy">
+    <h2>Mira un itinerario de 14 días</h2>
+    <p>De Chicago a Santa Monica por los ocho estados: unas 2316 millas, o unas 165 millas por día. Léelo día a día, luego ábrelo en el planificador y cambia lo que quieras.</p>
+    <p><a href="/es/guides/route-66-14-day-itinerary/">La Route 66 en 14 días, día a día</a></p>
+  </div></div></section>
   <section class="sec white"><div class="wrap"><div class="guide-copy">
-    <h2>¿Cuántos días necesitas?</h2>
+    <h2>¿Cuántos días necesitas para recorrer la <span class="nb">Route 66</span>?</h2>
     <p>Para un primer viaje completo, yo apuntaría a 21 días. Así queda espacio para los trazados antiguos, los museos y las paradas que no tenías planeadas.</p>
     <ul>
       <li><b>Menos de una semana:</b> elige un solo tramo y hazlo bien.</li>
@@ -275,31 +306,50 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
       <li><b>21 días:</b> tiempo para bajar el ritmo.</li>
       <li><b>Un mes:</b> la versión de lujo. Quédate dos noches donde valga la pena.</li>
     </ul>
-    <p><a href="/es/guides/how-many-days-route-66/">¿Cuántos días necesitas para recorrer la Route 66?</a></p>
+    <p><a href="/es/guides/how-many-days-route-66/">Lee la guía completa para elegir tus días</a></p>
   </div></div></section>
   <section class="sec"><div class="wrap"><div class="guide-copy">
-    <h2>Creado por alguien que la recorrió</h2>
-    <p>Manejé un primer tramo de la Route 66 en 2017, sobre todo Illinois. En marzo de 2026 volví por la ruta completa, de Los Ángeles a Chicago. Este planificador te da un primer borrador de tu viaje, no la versión de alguien más. Cámbialo sobre la marcha.</p>
-    <p class="by"><b>Carole</b><a href="/es/about/">Lee mi historia</a></p>
+    <h2>Hecho para la <span class="nb">Route 66</span>, y solo para ella</h2>
+    <p>La mayoría de los planificadores sirven para ir de un lugar a otro. En la Route 66, viajas por la ruta misma. Este planificador sigue la ruta histórica, por los pueblos, los diners y los lugares emblemáticos que las autopistas dejaron de lado.</p>
+    <p>La ruta cambió de trazado muchas veces, así que ningún itinerario puede seguir todas sus versiones. Este te da un recorrido claro para empezar y deja espacio para tus propios desvíos.</p>
+    <p>Para todo lo que hay en el camino está la app Route 66 Logbook: un mapa comunitario con más de 1000 paradas en los ocho estados. Explorar el mapa es gratis y, con una cuenta gratis, contribuir también. Un pago único agrega la planificación y tu propio Diario.</p>
   </div></div></section>
   <section class="sec white"><div class="wrap"><div class="guide-copy">
-    <h2>Preguntas</h2>
+    <h2>Creado por alguien que la recorrió</h2>
+    <p>Manejé un primer tramo de la Route 66 en 2017, sobre todo Illinois. En marzo de 2026 volví por la ruta completa, de Los Ángeles a Chicago. Route 66 Logbook es la app que me hubiera gustado tener.</p>
+    <p>Este planificador te da un primer borrador de tu viaje, no la versión de alguien más. Cámbialo sobre la marcha.</p>
+    <p class="by"><b>Carole Richard, fundadora de Route 66 Logbook</b><a href="/es/about/">Lee mi historia</a></p>
+  </div></div></section>
+  <section class="sec"><div class="wrap"><div class="guide-copy">
+    <h2>Planificador de la <span class="nb">Route 66</span>: tus preguntas</h2>
     <h3>¿El planificador de viaje de la Route 66 es gratis?</h3>
-    <p>Sí. Es gratis y no necesitas una cuenta.</p>
+    <p>Sí. El planificador de Route 66 Logbook es gratis, sin cuenta ni suscripción. Responde siete preguntas y recibes un itinerario día a día.</p>
+    <h3>¿Tengo que descargar una app?</h3>
+    <p>No. El planificador de la Route 66 funciona en tu navegador, en el teléfono o en la computadora. La app Route 66 Logbook es aparte y opcional.</p>
+    <h3>¿Puedo planear un itinerario de dos semanas por la Route 66?</h3>
+    <p>Sí. Elige 14 días y el planificador traza toda la ruta, de Chicago a Santa Monica o al revés, a unas 165 millas por día. También puedes leer <a href="/es/guides/route-66-14-day-itinerary/">un ejemplo de itinerario de 14 días por la Route 66</a>.</p>
+    <h3>¿El itinerario incluye distancias y paradas?</h3>
+    <p>Sí. Cada día de tu itinerario por la Route 66 muestra las millas y el tiempo de manejo aproximados, dónde pasar la noche y algunas paradas sugeridas.</p>
+    <h3>¿Puedo planear el viaje según mis intereses?</h3>
+    <p>Sí. Elige hasta tres intereses, como neón y diners, pueblos fantasma o museos e historia, y el planificador te sugiere paradas de la Route 66 que van con ellos.</p>
     <h3>¿Puedo recorrer la Route 66 de Santa Monica a Chicago?</h3>
-    <p>Sí. Elige «Hacia el este» y el itinerario va de Santa Monica hacia Chicago.</p>
+    <p>Sí. La Route 66 se puede recorrer en ambas direcciones. Elige «Hacia el este» y tu itinerario va de Santa Monica hacia Chicago.</p>
     <h3>¿Puedo planear solo una parte de la Route 66?</h3>
-    <p>Sí. Elige el Medio Oeste, el corazón del país o el Suroeste. ¿No sabes? El planificador te sugiere lo que encaja con tu tiempo.</p>
-    <h3>¿Sigue la ruta histórica?</h3>
-    <p>Las distancias son aproximadas y siguen los trazados históricos. Algunos tramos viejos no están pavimentados, están en mal estado o cerrados, así que revisa las condiciones locales antes de tomarlos.</p>
+    <p>Sí. En el planificador, elige el Medio Oeste, el corazón del país o el Suroeste en lugar de toda la ruta. ¿No sabes? Te sugiere lo que encaja con tu tiempo.</p>
+    <h3>¿El planificador sigue la ruta histórica?</h3>
+    <p>Sí. Las distancias son aproximadas y siguen los trazados históricos de la Route 66. Algunos tramos viejos no están pavimentados, están en mal estado o cerrados, así que revisa las condiciones locales antes de tomarlos.</p>
     <h3>¿Sirve para una casa rodante o una moto?</h3>
-    <p>Sí. Elige tu vehículo y el plan incluye consejos para él.</p>
-    <h3>¿Puedo guardar mi itinerario?</h3>
-    <p>Sí. Comparte el enlace de tu plan, guárdalo en favoritos o imprime el itinerario.</p>
-    <h3>¿Qué agrega la app?</h3>
+    <p>Sí. Elige casa rodante, moto, auto o vehículo eléctrico, y tu plan de la Route 66 incluye consejos para él.</p>
+    <h3>¿Puedo guardar o imprimir mi itinerario por la Route 66?</h3>
+    <p>Sí. Guarda el enlace de tu itinerario en favoritos, compártelo o imprime el plan. No hay que crear una cuenta.</p>
+    <h3>¿Qué agrega la app Route 66 Logbook?</h3>
     <p>El planificador te da algunos imperdibles por día. La app Route 66 Logbook, para iPhone y Android, tiene en el mapa más de 1000 paradas en los ocho estados, actualizadas por quienes recorren la ruta. Explorar el mapa es gratis. Un pago único agrega la planificación y tu propio Diario. Sin suscripción.</p>
     <h3>¿Cuánto mide la Route 66?</h3>
     <p>Históricamente, 2448 millas (3940 km) de Chicago a Santa Monica. La ruta cambió de trazado muchas veces, así que depende de cuáles sigas. La ruta de nuestro planificador mide unas 2316 millas (3727 km).</p>
+  </div></div></section>
+  <section class="sec white"><div class="wrap"><div class="guide-copy">
+    <h2>¿Planeamos tu viaje por la <span class="nb">Route 66</span>?</h2>
+    <p class="start-again"><button class="btn" type="button" onclick="document.getElementById('startBtn').click()">Armar mi itinerario</button></p>
   </div></div></section>
 </section>
 <section id="quiz" class="quiz hidden" aria-labelledby="qTitle"><div class="wrap">

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Route 66 trip planner: your day by day itinerary · Route 66 Logbook</title>
-<meta name="description" content="Plan your Route 66 road trip in a minute. Choose your days, season and interests and get a day by day itinerary from Chicago to Santa Monica, with stops, advice and a shareable link.">
+<title>Free Route 66 trip planner: your day by day itinerary · Route 66 Logbook</title>
+<meta name="description" content="Build a free Route 66 itinerary, day by day, with approximate miles, driving times, overnight towns and historic stops. Both directions. No sign-up.">
 <link rel="canonical" href="https://route66logbook.com/trip-planner/">
 <link rel="alternate" hreflang="en" href="https://route66logbook.com/trip-planner/">
 <link rel="alternate" hreflang="fr" href="https://route66logbook.com/fr/trip-planner/">
@@ -16,21 +16,21 @@
 <meta property="og:site_name" content="Route 66 Logbook">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://route66logbook.com/trip-planner/">
-<meta property="og:title" content="Route 66 trip planner: your day by day itinerary · Route 66 Logbook">
-<meta property="og:description" content="Plan your Route 66 road trip in a minute. Choose your days, season and interests and get a day by day itinerary from Chicago to Santa Monica, with stops, advice and a shareable link.">
+<meta property="og:title" content="Free Route 66 trip planner: your day by day itinerary · Route 66 Logbook">
+<meta property="og:description" content="Build a free Route 66 itinerary, day by day, with approximate miles, driving times, overnight towns and historic stops. Both directions. No sign-up.">
 <meta property="og:image" content="https://route66logbook.com/images/og-home.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Route 66 trip planner: your day by day itinerary · Route 66 Logbook">
-<meta name="twitter:description" content="Plan your Route 66 road trip in a minute. Choose your days, season and interests and get a day by day itinerary from Chicago to Santa Monica, with stops, advice and a shareable link.">
+<meta name="twitter:title" content="Free Route 66 trip planner: your day by day itinerary · Route 66 Logbook">
+<meta name="twitter:description" content="Build a free Route 66 itinerary, day by day, with approximate miles, driving times, overnight towns and historic stops. Both directions. No sign-up.">
 <meta name="twitter:image" content="https://route66logbook.com/images/og-home.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&amp;display=swap" rel="stylesheet">
 <link rel="preload" href="/fonts/apfel-grotezk-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles/fonts.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Route 66 trip planner: your day by day itinerary","url":"https://route66logbook.com/trip-planner/","applicationCategory":"TravelApplication","operatingSystem":"Any","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Route 66 Logbook","url":"https://route66logbook.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Route 66 trip planner","description":"A free online planner that builds a day by day Route 66 itinerary from seven answers, with approximate miles, driving times, overnight towns and suggested stops.","url":"https://route66logbook.com/trip-planner/","applicationCategory":"TravelApplication","operatingSystem":"Any","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Route 66 Logbook","url":"https://route66logbook.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://route66logbook.com/"},{"@type":"ListItem","position":2,"name":"Trip planner","item":"https://route66logbook.com/trip-planner/"}]}</script>
 <style>
 
@@ -243,6 +243,20 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
 .guide-copy .by b{margin-right:14px}
 /* small phones: "Bloomington→Litchfield" is one unbreakable word unless the line may break at the arrow */
 @media (max-width:400px){.day h4 .arr{display:inline-block}}
+/* landing copy, second version */
+.hero .eyebrow{font-size:14px;letter-spacing:.12em}
+.hero .wrap.how{display:block}
+.hero h1 .red,.nb{white-space:nowrap}
+.guide-copy p+p{margin-top:16px}
+.steps3-h{font-size:clamp(28px,3.4vw,40px);margin:64px 0 0}
+.hero .steps3-h+.steps3{margin-top:24px}
+.get{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+.get div{background:var(--sand);border-radius:20px;padding:26px 24px}
+.guide-copy.wide{max-width:none}.guide-copy.wide>p{max-width:760px}
+.guide-copy .get h3{margin:0 0 8px;font-size:20px}
+.guide-copy .get p{font-size:16px;line-height:1.55}
+.start-again{margin-top:26px}
+@media (max-width:860px){.get{grid-template-columns:1fr;gap:14px}}
 </style>
 </head>
 <body>
@@ -251,22 +265,39 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
 <section id="welcome" class="fade">
   <div class="hero"><div class="wrap">
     <div>
-      <span class="eyebrow">Trip planner · 100 years of the Mother Road</span>
-      <h1>Plan your <span class="red">Route 66</span> trip</h1>
-      <p class="lede">Tell us how long you have, when you’re going and what you love. We’ll map out a day by day route from Chicago to Santa Monica, or the stretch that suits you.</p>
-      <button class="btn" id="startBtn" type="button">Take the quiz</button>
-      <div class="meta"><span>About 1 minute</span><span>·</span><span>7 questions</span><span>·</span><span>Day by day itinerary</span></div>
+      <span class="eyebrow">Free · No sign-up · Made for your trip</span>
+      <h1>Your free <span class="red">Route 66</span> trip planner</h1>
+      <p class="lede">Tell us how many days you have, when you’re going and what you love. You’ll get a day by day itinerary for the whole road, or the stretch that suits you, in either direction.</p>
+      <button class="btn" id="startBtn" type="button">Build my itinerary</button>
+      <div class="meta"><span>About 1 minute</span><span>·</span><span>7 questions</span><span>·</span><span>Share it or print it</span></div>
     </div>
     <div class="hero-img"><img src="/images/3.jpg" alt="Wigwam Motel on Route 66"></div>
   </div>
-  <div class="wrap steps3">
-    <div><b>01</b><h2 class="h4">Your time</h2><p>How many days, which stretch and which direction.</p></div>
-    <div><b>02</b><h2 class="h4">Your trip</h2><p>Season, vehicle and the pace you like to travel at.</p></div>
-    <div><b>03</b><h2 class="h4">Your road</h2><p>The diners, giants, ghost towns or canyons you came for.</p></div>
-  </div></div>
+  <div class="wrap how"><h2 class="steps3-h">How the trip planner works</h2><div class="steps3">
+    <div><b>01</b><h3 class="h4">Your time</h3><p>How many days, which stretch and which direction.</p></div>
+    <div><b>02</b><h3 class="h4">Your trip</h3><p>Season, vehicle and the pace you like to travel at.</p></div>
+    <div><b>03</b><h3 class="h4">Your road</h3><p>The diners, giants, ghost towns or canyons you came for.</p></div>
+  </div></div></div>
   <noscript><p class="wrap">The trip planner needs JavaScript. You can still read our <a href="/guides/route-66-itinerary/">Route 66 itinerary guide</a>.</p></noscript>
+  <section class="sec white"><div class="wrap"><div class="guide-copy wide">
+    <h2>What’s in your itinerary</h2>
+    <p>The Route 66 Logbook trip planner turns seven answers into a plan you can start from: how far to drive each day, where to spend the night and what to stop for.</p>
+    <div class="get">
+      <div><h3>Day by day stages</h3><p>Where each day starts and ends, with an overnight town.</p></div>
+      <div><h3>Miles and driving time</h3><p>Approximate figures for each day, plus time to allow for the stops.</p></div>
+      <div><h3>Stops you’ll like</h3><p>Diners, neon, museums, roadside giants or ghost towns, chosen around your interests.</p></div>
+      <div><h3>Advice for your trip</h3><p>Tips for your season and your vehicle, and a checklist before you go.</p></div>
+      <div><h3>Your stretch, your way</h3><p>Westbound or eastbound, all eight states or just one section.</p></div>
+      <div><h3>Yours to keep</h3><p>Bookmark it, print it or share the link with whoever’s coming along.</p></div>
+    </div>
+  </div></div></section>
+  <section class="sec"><div class="wrap"><div class="guide-copy">
+    <h2>See a 14 day itinerary</h2>
+    <p>Chicago to Santa Monica across all eight states: about 2,316 miles, or about 165 miles a day. Read it day by day, then open it in the planner and change what you like.</p>
+    <p><a href="/guides/route-66-14-day-itinerary/">Route 66 in 14 days, day by day</a></p>
+  </div></div></section>
   <section class="sec white"><div class="wrap"><div class="guide-copy">
-    <h2>How many days do you need?</h2>
+    <h2>How many days do you need to drive <span class="nb">Route 66</span>?</h2>
     <p>For a first full trip, I’d aim for 21 days. It leaves room for old alignments, museums and the stops you didn’t plan.</p>
     <ul>
       <li><b>Under a week:</b> pick one stretch and do it well.</li>
@@ -275,31 +306,50 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
       <li><b>21 days:</b> time to slow down.</li>
       <li><b>A month:</b> the luxury version. Stay two nights where it deserves it.</li>
     </ul>
-    <p><a href="/guides/how-many-days-route-66/">How many days do you need to drive Route 66?</a></p>
+    <p><a href="/guides/how-many-days-route-66/">Read the full guide to choosing your days</a></p>
   </div></div></section>
   <section class="sec"><div class="wrap"><div class="guide-copy">
-    <h2>Built by someone who drove it</h2>
-    <p>I first drove a piece of Route 66 in 2017, Illinois especially. In March 2026 I came back for the full road, Los Angeles to Chicago. This planner is a first draft of your trip, not someone else’s version of it. Change it as you go.</p>
-    <p class="by"><b>Carole</b><a href="/about/">Read my story</a></p>
+    <h2>Made for <span class="nb">Route 66</span>, and only <span class="nb">Route 66</span></h2>
+    <p>Most trip planners are built to get you from one place to another. On Route 66, the road is the reason you came. This planner follows the historic road, through the small towns, diners and landmarks the interstates left behind.</p>
+    <p>The road was moved many times, so no single itinerary can follow every version of it. This one gives you a clear route to start from, and leaves room for your own detours.</p>
+    <p>For the stops in between, there’s the Route 66 Logbook app: a community map of more than 1,000 stops across all eight states. The map is free to explore and, with a free account, free to add to. A one-time unlock adds planning and your own logbook.</p>
   </div></div></section>
   <section class="sec white"><div class="wrap"><div class="guide-copy">
-    <h2>Questions</h2>
+    <h2>Built by someone who drove it</h2>
+    <p>I first drove a piece of Route 66 in 2017, Illinois especially. In March 2026 I came back for the full road, Los Angeles to Chicago. Route 66 Logbook is the app I wish I’d had.</p>
+    <p>This planner is a first draft of your trip, not someone else’s version of it. Change it as you go.</p>
+    <p class="by"><b>Carole Richard, founder of Route 66 Logbook</b><a href="/about/">Read my story</a></p>
+  </div></div></section>
+  <section class="sec"><div class="wrap"><div class="guide-copy">
+    <h2><span class="nb">Route 66</span> trip planner: your questions</h2>
     <h3>Is the Route 66 trip planner free?</h3>
-    <p>Yes. It’s free and you don’t need an account.</p>
+    <p>Yes. The Route 66 Logbook trip planner is free to use, with no account and no subscription. Answer seven questions and you get a day by day itinerary.</p>
+    <h3>Do I need to download an app?</h3>
+    <p>No. The Route 66 trip planner works in your web browser, on a phone or a computer. The Route 66 Logbook app is separate and optional.</p>
+    <h3>Can I plan a two week Route 66 itinerary?</h3>
+    <p>Yes. Choose 14 days and the planner maps the whole road, Chicago to Santa Monica or the other way, at about 165 miles a day. You can also read <a href="/guides/route-66-14-day-itinerary/">a sample 14 day Route 66 itinerary</a>.</p>
+    <h3>Does the itinerary include distances and stops?</h3>
+    <p>Yes. Each day of your Route 66 itinerary shows the approximate miles and driving time, where to spend the night and a few suggested stops.</p>
+    <h3>Can I plan a trip around my interests?</h3>
+    <p>Yes. Choose up to three interests, such as neon and diners, ghost towns or museums and history, and the planner suggests Route 66 stops to match.</p>
     <h3>Can I drive Route 66 from Santa Monica to Chicago?</h3>
-    <p>Yes. Choose eastbound and the itinerary runs from Santa Monica towards Chicago.</p>
+    <p>Yes. Route 66 can be driven in either direction. Choose eastbound and your itinerary runs from Santa Monica towards Chicago.</p>
     <h3>Can I plan just part of Route 66?</h3>
-    <p>Yes. Choose the Midwest, the heartland or the Southwest. Not sure? The planner suggests what fits your time.</p>
-    <h3>Does it follow the historic road?</h3>
-    <p>Distances are approximate and follow the historic alignments. Some old sections are unpaved, rough or closed, so check local conditions before you drive them.</p>
+    <p>Yes. In the planner, choose the Midwest, the heartland or the Southwest instead of the whole road. Not sure? It suggests what fits your time.</p>
+    <h3>Does the planner follow the historic road?</h3>
+    <p>Yes. Distances are approximate and follow the historic alignments of Route 66. Some old sections are unpaved, rough or closed, so check local conditions before you drive them.</p>
     <h3>Does it work for an RV or a motorcycle?</h3>
-    <p>Yes. Choose your vehicle and the plan includes advice for it.</p>
-    <h3>Can I save my itinerary?</h3>
-    <p>Yes. Share or bookmark the link to your plan, or print it.</p>
-    <h3>What does the app add?</h3>
-    <p>The planner gives you a few highlights for each day. The Route 66 Logbook app, on iPhone and Android, maps more than 1,000 stops across all eight states, kept up to date by travellers. The map is free to explore. A one-time unlock adds planning and your own logbook. No subscription.</p>
+    <p>Yes. Choose an RV, a motorcycle, a car or an electric vehicle, and your Route 66 plan includes advice for it.</p>
+    <h3>Can I save or print my Route 66 itinerary?</h3>
+    <p>Yes. Bookmark or share the link to your itinerary, or print it. There’s no account to create.</p>
+    <h3>What does the Route 66 Logbook app add?</h3>
+    <p>The trip planner gives you a few highlights for each day. The Route 66 Logbook app, on iPhone and Android, maps more than 1,000 stops across all eight states, kept up to date by travellers. The map is free to explore. A one-time unlock adds planning and your own logbook. No subscription.</p>
     <h3>How long is Route 66?</h3>
     <p>Historically, 2,448 miles (3,940 km) from Chicago to Santa Monica. The road moved many times, so it depends which alignments you follow. The route in our planner measures about 2,316 miles (3,727 km).</p>
+  </div></div></section>
+  <section class="sec white"><div class="wrap"><div class="guide-copy">
+    <h2>Ready to plan your <span class="nb">Route 66</span> trip?</h2>
+    <p class="start-again"><button class="btn" type="button" onclick="document.getElementById('startBtn').click()">Build my itinerary</button></p>
   </div></div></section>
 </section>
 <section id="quiz" class="quiz hidden" aria-labelledby="qTitle"><div class="wrap">

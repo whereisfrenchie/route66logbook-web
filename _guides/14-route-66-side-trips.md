@@ -17,6 +17,8 @@ The detours below run from east to west, state by state. Not every Route 66 stat
 
 Each comes with a card showing where it is, where to leave the road, how long the drive takes and what it really costs your trip. Drive times are approximate, based on today's roads in normal traffic and measured from the Route 66 town or exit named on the card. Opening hours, access conditions and fees change, so check current information before you set off, particularly for national parks, tribal lands and remote desert areas.
 
+Sort out the main road first: [build your Route 66 itinerary](/trip-planner/), then see which detours fit.
+
 [[states]]
 
 [[state Illinois | /images/guides/badges/illinois.png]]

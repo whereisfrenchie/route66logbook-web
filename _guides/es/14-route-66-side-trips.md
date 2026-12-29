@@ -18,6 +18,8 @@ Los desvíos de abajo van de este a oeste, estado por estado. No todos los estad
 
 Cada uno viene con una ficha que muestra dónde está, dónde salirte de la carretera, cuánto dura el trayecto y lo que realmente le cuesta a tu viaje. Los tiempos de manejo son aproximados, calculados con las carreteras de hoy y tráfico normal, y medidos desde el pueblo o la salida de la Route 66 que aparece en la ficha. Los horarios, las condiciones de acceso y las tarifas cambian, así que consulta la información actualizada antes de salir, sobre todo para los parques nacionales, las tierras tribales y las zonas remotas del desierto.
 
+Primero resuelve la ruta principal: [arma tu itinerario por la Route 66](/es/trip-planner/) y luego mira qué desvíos caben.
+
 [[states]]
 
 [[state Illinois | /images/guides/badges/illinois.png]]

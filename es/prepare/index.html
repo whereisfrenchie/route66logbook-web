@@ -125,6 +125,9 @@
     }
     .section-title em { color: var(--coral); font-style: normal; }
     .section-title .serif { font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; }
+    .planner-link { font-size: 17px; line-height: 1.6; margin-top: 32px; }
+    .planner-link a { color: var(--charcoal); text-decoration-color: var(--coral); text-underline-offset: 3px; }
+    .planner-link a:hover { color: var(--coral); }
     .section-intro {
       font-family: 'Instrument Serif', serif; font-style: italic;
       font-size: 19px; color: rgba(43,48,51,0.55); line-height: 1.65;
@@ -450,6 +453,11 @@
     @media (max-width: 560px) {
       .seasons, .check-grid { grid-template-columns: 1fr; }
     }
+    /* "Limpieza de habitaciones" in the tips card is wider than a small phone. */
+    @media (max-width: 380px) {
+      .tipline { flex-wrap: wrap; gap: 0 14px; }
+      .tipline b { white-space: normal; }
+    }
   </style>
   <link rel="stylesheet" href="/styles/guide-tiles.css">
 </head>
@@ -556,6 +564,7 @@
             <p class="note">Haz toda la ruta, un fin de semana a la vez.</p>
           </div>
         </div>
+        <p class="planner-link">¿No sabes cuál va contigo? <a href="/es/trip-planner/">Prueba el planificador de viaje de la Route 66</a> y ten tu itinerario día a día en más o menos un minuto.</p>
       </div>
     </section>
 

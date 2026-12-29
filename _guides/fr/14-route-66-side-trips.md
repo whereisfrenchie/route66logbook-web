@@ -18,6 +18,8 @@ Les détours ci-dessous vont d’est en ouest, État par État. Les États de la
 
 Chacun s’accompagne d’une fiche qui montre où il se trouve, où quitter la route, combien de temps dure le trajet et ce qu’il coûte vraiment à ton voyage. Les temps de trajet sont approximatifs, calculés sur les routes d’aujourd’hui avec une circulation normale, depuis la ville ou la sortie de la Route 66 indiquée sur la fiche. Les horaires, les conditions d’accès et les tarifs changent : vérifie les informations à jour avant de partir, surtout pour les parcs nationaux, les terres tribales et les zones désertiques isolées.
 
+Commence par la route principale : [crée ton itinéraire Route 66](/fr/trip-planner/), puis vois quels détours y trouvent leur place.
+
 [[states]]
 
 [[state Illinois | /images/guides/badges/illinois.png]]

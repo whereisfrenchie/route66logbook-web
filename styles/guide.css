@@ -326,6 +326,10 @@ img { max-width: 100%; }
   font-family: 'Instrument Serif', serif; font-style: italic;
   font-size: 17px; color: rgba(43,48,51,0.45);
 }
+/* The trip planner link under "Plan your trip" on /guides/. */
+.planner-link { font-size: 17px; line-height: 1.6; margin: -8px 0 28px; }
+.planner-link a { color: var(--charcoal); text-decoration-color: var(--coral); text-underline-offset: 3px; }
+.planner-link a:hover { color: var(--coral); }
 /* The tiles themselves are in guide-tiles.css, shared with /history/ and /prepare/. */
 
 /* KEEP READING (end of an article) */

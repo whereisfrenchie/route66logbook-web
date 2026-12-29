@@ -610,6 +610,9 @@ module.exports = function buildGuide({ ROOT, SITE, die, write, warn }) {
         `        <h2 class="group-title">${T(`group.${g}.title`)}</h2>\n` +
         `        <span class="group-count">${plural(T, 'group.count', list.length)}</span>\n` +
         `      </div>\n` +
+        // The trip planner link sits under "Plan your trip" only. No .reveal: it
+        // must show with JavaScript off.
+        (g === 'plan' ? `      <p class="planner-link">${T('group.plan.planner')}</p>\n` : '') +
         `      <div class="tiles">\n${list.map(tile).join('\n')}\n      </div>\n` +
         `    </section>\n`;
     }).join('\n');

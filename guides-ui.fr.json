@@ -2,6 +2,7 @@
   "og.locale": "fr_FR",
   "group.plan.name": "Préparer ton voyage",
   "group.plan.title": "Préparer ton <em>voyage.</em>",
+  "group.plan.planner": "Tu préfères commencer par un plan ? <a href=\"/fr/trip-planner/\">Fais le quiz du planificateur de voyage Route 66.</a>",
   "group.places.name": "Où s’arrêter",
   "group.places.title": "Où s’<em>arrêter.</em>",
   "group.road.name": "Culture de la route",

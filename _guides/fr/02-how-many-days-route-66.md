@@ -54,6 +54,8 @@ La question n’est pas seulement de savoir combien de miles tu peux avaler en u
 
 Pour une [première Route 66 complète](/fr/guides/route-66-first-timers-guide/), vise vingt et un jours si tu le peux. Si tu n’en as que quatorze, construis un itinéraire plus resserré et assume les compromis. Si tu en as dix, envisage sérieusement de choisir une section plutôt que de forcer toute la route. Un superbe voyage de l’Illinois à l’Oklahoma ou du Nouveau-Mexique à la Californie peut être bien plus satisfaisant qu’une traversée effrénée où chaque journée ressemble à une échéance.
 
+Tu sais de combien de jours tu disposes ? [Regarde ce que ça donne dans le planificateur de voyage Route 66.](/fr/trip-planner/)
+
 ## Pourquoi l’ancien kilométrage ne dit pas tout
 
 Le chiffre habituel est d’environ 2 400 miles, même si le kilométrage exact dépend du tracé et de l’époque que l’on compte. La Route 66 a été déplacée, redressée et contournée à plusieurs reprises au cours de sa vie ; un voyage sur la route historique est donc rarement aussi simple que de diviser 2 400 miles par le nombre de jours dont tu disposes.

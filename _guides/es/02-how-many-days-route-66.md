@@ -54,6 +54,8 @@ La pregunta no es solo cuánto puedes manejar en un día. Es cuánto de ese día
 
 Para una [primera Route 66 completa](/es/guides/route-66-first-timers-guide/), apunta a veintiún días si puedes. Si solo tienes catorce, arma un itinerario más ajustado y acepta las concesiones. Si tienes diez días, considera en serio elegir un tramo en vez de forzar toda la ruta. Un gran viaje de Illinois a Oklahoma o de Nuevo México a California puede ser mucho más satisfactorio que una travesía frenética en la que cada día se siente como una fecha límite.
 
+¿Ya sabes cuántos días tienes? [Mira cómo quedan en el planificador de viaje de la Route 66.](/es/trip-planner/)
+
 ## Por qué el kilometraje de siempre no cuenta toda la historia
 
 La cifra habitual es de unas 2,400 millas, aunque el kilometraje exacto depende del trazado y de la época que se cuente. La Route 66 fue desplazada, enderezada y esquivada una y otra vez a lo largo de su vida, así que un viaje por la ruta histórica rara vez es tan simple como dividir 2,400 millas entre los días que tienes.

@@ -20,6 +20,8 @@ Arma tu itinerario alrededor de los pueblos donde pasarás la noche, no de las a
 
 > Planea las noches. Deja a los días un poco de margen para moverse.
 
+Si quieres una primera columna vertebral para empezar, [el planificador de viaje de la Route 66](/es/trip-planner/) te propone una, noche por noche.
+
 ## Respeta los tramos
 
 No recorras la misma cantidad de millas todos los días. Illinois y Misuri están llenos de pueblos pequeños y paradas frecuentes, así que un día de manejo relativamente corto puede llevar horas. Oklahoma tiene uno de los tramos más largos de la Route 66 y muchos motivos para parar. El Panhandle de Texas puede ir más rápido, a menos que te encanten la fotografía y los paisajes abiertos. Nuevo México premia el viaje lento, sobre todo si [te desvías a Santa Fe](/es/guides/route-66-side-trips/) o te quedas un rato por Tucumcari y Albuquerque. Arizona y California pueden ser más exigentes de lo que parecen, porque las distancias del desierto, el calor y los pasos de montaña cambian por completo el ritmo.

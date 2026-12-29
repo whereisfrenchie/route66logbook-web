@@ -53,6 +53,8 @@ The question is not only how far you can drive in a day. It is how much of that 
 
 For a [first full Route 66 trip](/guides/route-66-first-timers-guide/), aim for twenty-one days if you can. If you only have fourteen, build a sharper itinerary and accept the trade-offs. If you have ten days, seriously consider choosing a section rather than forcing the whole road. A brilliant Illinois-to-Oklahoma or New Mexico-to-California trip can be far more satisfying than a frantic full crossing where every day feels like a deadline.
 
+Know how many days you have? [See what they look like in the Route 66 trip planner.](/trip-planner/)
+
 ## Why the old mileage does not tell the whole story
 
 The familiar headline figure is about 2,400 miles, although the exact mileage depends on the alignment and era being counted. Route 66 was repeatedly moved, straightened and bypassed during its lifetime, so a historic-route trip is rarely as simple as dividing 2,400 miles by the number of days you have.

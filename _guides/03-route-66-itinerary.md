@@ -21,6 +21,8 @@ Build your itinerary around overnight towns rather than individual attractions. 
 
 If you want a first spine to work from, [the Route 66 trip planner](/trip-planner/) will suggest one, night by night.
 
+Want to see a finished one? Here is [Route 66 in 14 days, day by day](/guides/route-66-14-day-itinerary/).
+
 ## Respect the sections
 
 Do not make every day the same mileage. Illinois and Missouri are full of small towns and frequent stops, so a relatively short driving day can still take hours. Oklahoma has one of the largest Route 66 footprints and plenty of reasons to stop along the way. The Texas Panhandle can move faster, unless you love photography and wide-open landscapes. New Mexico rewards slow travel, especially if you [detour into Santa Fe](/guides/route-66-side-trips/) or spend time around Tucumcari and Albuquerque. Arizona and California can be deceptively demanding because desert distances, heat and mountain passes change the pace completely.

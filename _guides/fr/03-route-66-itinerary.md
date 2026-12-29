@@ -22,6 +22,8 @@ Construis ton itinéraire autour des villes-étapes pour la nuit plutôt qu’au
 
 Si tu veux une première colonne vertébrale pour démarrer, [le planificateur de voyage Route 66](/fr/trip-planner/) t’en propose une, nuit par nuit.
 
+Envie d’en voir un tout fait ? Voici [la Route 66 en 14 jours, jour par jour](/fr/guides/route-66-14-day-itinerary/).
+
 ## Respecte les sections
 
 Ne fais pas le même nombre de miles chaque jour. L’Illinois et le Missouri regorgent de petites villes et d’arrêts rapprochés : une journée de conduite plutôt courte peut quand même durer des heures. L’Oklahoma compte parmi les plus longs tronçons de la Route 66, avec plein de raisons de s’arrêter. Le Panhandle du Texas peut se traverser plus vite, sauf si tu adores la photo et les grands paysages ouverts. Le Nouveau-Mexique récompense la lenteur, surtout si tu [fais un détour par Santa Fe](/fr/guides/route-66-side-trips/) ou si tu prends du temps autour de Tucumcari et d’Albuquerque. L’Arizona et la Californie peuvent être plus exigeants qu’ils n’en ont l’air : les distances du désert, la chaleur et les cols de montagne changent complètement le rythme.
